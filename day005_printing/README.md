@@ -48,7 +48,7 @@ When it's all done, `cargo run -p day005_printing` prints the line four times, t
 
 **Useful later:**
 - `cargo run 2> notes.txt` sends standard error to a file instead.
-- Width, alignment and decimals, like `{:>8}` and `{:.2}`, are Day 6.
+- Width, alignment and decimals, like `{:>8}` and `{:.2}`, are [Day 6](../day006_formatting).
 - `{:?}` prints a value the way a programmer wants to see it. That's Day 7.
 
 Solutions are published on the `solutions` branch 7 days after the video.
