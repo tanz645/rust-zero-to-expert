@@ -10,6 +10,7 @@ One folder per lesson day. Each has a `README.md` with the tasks and a starter c
 | 4 | Anatomy of a Rust program & comments | [▶ Watch](https://www.youtube.com/watch?v=1xdVQSOrFA8) | [`day004_anatomy`](day004_anatomy) |
 | 5 | Printing & placeholders: println!, format!, eprintln! | [▶ Watch](https://www.youtube.com/watch?v=PO5e7TG11Ks) | [`day005_printing`](day005_printing) |
 | 6 | Formatting like a pro: width, alignment, decimals, hex & binary | [▶ Watch](https://www.youtube.com/watch?v=eNKRhjF0ZVw) | [`day006_formatting`](day006_formatting) |
+| 7 | Debug vs Display: {:?}, {:#?} & your own types | [▶ Watch](https://www.youtube.com/watch?v=l5vXUtH5k8g) | [`day007_debug_display`](day007_debug_display) |
 
 ```bash
 cargo run -p day001_why_rust      # run a lesson's program

@@ -57,6 +57,6 @@ Everything after `:` inside the braces says *how* to print the value, in this or
 **Useful later:**
 - `{:e}` prints scientific notation: `1234.5` → `1.2345e3`.
 - `{:+}` always shows the sign: `+5`.
-- `{:?}` and `{:#?}` print values for programmers. That's Day 7.
+- `{:?}` and `{:#?}` print values for programmers. That's [Day 7](../day007_debug_display).
 
 Solutions are published on the `solutions` branch 7 days after the video.

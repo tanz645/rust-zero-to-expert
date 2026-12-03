@@ -25,3 +25,7 @@ version = "0.1.0"
 [[package]]
 name = "day006_formatting"
 version = "0.1.0"
+
+[[package]]
+name = "day007_debug_display"
+version = "0.1.0"
