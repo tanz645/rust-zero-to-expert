@@ -29,3 +29,7 @@ version = "0.1.0"
 [[package]]
 name = "day007_debug_display"
 version = "0.1.0"
+
+[[package]]
+name = "day008_receipt"
+version = "0.1.0"
