@@ -12,6 +12,7 @@ One folder per lesson day. Each has a `README.md` with the tasks and a starter c
 | 6 | Formatting like a pro: width, alignment, decimals, hex & binary | [▶ Watch](https://www.youtube.com/watch?v=eNKRhjF0ZVw) | [`day006_formatting`](day006_formatting) |
 | 7 | Debug vs Display: {:?}, {:#?} & your own types | [▶ Watch](https://www.youtube.com/watch?v=l5vXUtH5k8g) | [`day007_debug_display`](day007_debug_display) |
 | 8 | Build: a receipt printer (the Module 1 project) | [▶ Watch](https://www.youtube.com/watch?v=7mQkwra95uY) | [`day008_receipt`](day008_receipt) |
+| 9 | Variables & mutability: let, let mut, += and the warnings | [▶ Watch](https://www.youtube.com/watch?v=-miNR1zDcB0) | [`day009_variables`](day009_variables) |
 
 ```bash
 cargo run -p day001_why_rust      # run a lesson's program
