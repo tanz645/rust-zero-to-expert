@@ -14,6 +14,7 @@ One folder per lesson day. Each has a `README.md` with the tasks and a starter c
 | 8 | Build: a receipt printer (the Module 1 project) | [▶ Watch](https://www.youtube.com/watch?v=7mQkwra95uY) | [`day008_receipt`](day008_receipt) |
 | 9 | Variables & mutability: let, let mut, += and the warnings | [▶ Watch](https://www.youtube.com/watch?v=-miNR1zDcB0) | [`day009_variables`](day009_variables) |
 | 10 | Scope & shadowing: blocks, let twice, declare first & freezing | [▶ Watch](https://www.youtube.com/watch?v=FcG-lCekr98) | [`day010_scope`](day010_scope) |
+| 11 | Integers & overflow: i8 to u128, MIN/MAX, checked, wrapping & saturating | [▶ Watch](https://www.youtube.com/watch?v=PG5GJ3sq62A) | [`day011_integers`](day011_integers) |
 
 ```bash
 cargo run -p day001_why_rust      # run a lesson's program
