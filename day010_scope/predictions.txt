@@ -1,0 +1,11 @@
+# Day 10 · Predict, then run
+# Read each puzzle in src/main.rs, but don't run it yet!
+# Replace each ? with what you think that line prints. Then check: cargo test -p day010_scope
+puzzle 1: ?
+puzzle 2: ?
+puzzle 3: ?
+puzzle 4: ?
+puzzle 5: ?
+puzzle 6: ?
+
+# Challenge · explain your two trickiest puzzles below, on lines that start with #

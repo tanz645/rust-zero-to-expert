@@ -37,3 +37,7 @@ version = "0.1.0"
 [[package]]
 name = "day009_variables"
 version = "0.1.0"
+
+[[package]]
+name = "day010_scope"
+version = "0.1.0"
