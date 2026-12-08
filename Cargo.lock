@@ -45,3 +45,7 @@ version = "0.1.0"
 [[package]]
 name = "day011_integers"
 version = "0.1.0"
+
+[[package]]
+name = "day012_primitives"
+version = "0.1.0"

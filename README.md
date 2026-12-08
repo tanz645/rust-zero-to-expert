@@ -15,6 +15,7 @@ One folder per lesson day. Each has a `README.md` with the tasks and a starter c
 | 9 | Variables & mutability: let, let mut, += and the warnings | [▶ Watch](https://www.youtube.com/watch?v=-miNR1zDcB0) | [`day009_variables`](day009_variables) |
 | 10 | Scope & shadowing: blocks, let twice, declare first & freezing | [▶ Watch](https://www.youtube.com/watch?v=FcG-lCekr98) | [`day010_scope`](day010_scope) |
 | 11 | Integers & overflow: i8 to u128, MIN/MAX, checked, wrapping & saturating | [▶ Watch](https://www.youtube.com/watch?v=PG5GJ3sq62A) | [`day011_integers`](day011_integers) |
+| 12 | Floats, bool & char: f64 vs f32, 0.1 + 0.2, bool, char & bit operators | [▶ Watch](https://www.youtube.com/watch?v=p8_dNa5K8zI) | [`day012_primitives`](day012_primitives) |
 
 ```bash
 cargo run -p day001_why_rust      # run a lesson's program
