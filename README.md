@@ -17,6 +17,7 @@ One folder per lesson day. Each has a `README.md` with the tasks and a starter c
 | 11 | Integers & overflow: i8 to u128, MIN/MAX, checked, wrapping & saturating | [▶ Watch](https://www.youtube.com/watch?v=PG5GJ3sq62A) | [`day011_integers`](day011_integers) |
 | 12 | Floats, bool & char: f64 vs f32, 0.1 + 0.2, bool, char & bit operators | [▶ Watch](https://www.youtube.com/watch?v=p8_dNa5K8zI) | [`day012_primitives`](day012_primitives) |
 | 13 | Tuples: (f64, i32, bool), t.0, destructuring with let & returning two values | [▶ Watch](https://www.youtube.com/watch?v=F4XI1ngFCzI) | [`day013_tuples`](day013_tuples) |
+| 14 | Arrays & slices: [i32; 5], indexes from 0, get, slices like &xs[1..4], iter, sum, max & reverse | [▶ Watch](https://www.youtube.com/watch?v=5EsSV9_8aeA) | [`day014_arrays`](day014_arrays) |
 
 ```bash
 cargo run -p day001_why_rust      # run a lesson's program

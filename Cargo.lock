@@ -53,3 +53,7 @@ version = "0.1.0"
 [[package]]
 name = "day013_tuples"
 version = "0.1.0"
+
+[[package]]
+name = "day014_arrays"
+version = "0.1.0"
