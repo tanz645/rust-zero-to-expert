@@ -65,3 +65,15 @@ version = "0.1.0"
 [[package]]
 name = "day016_constants"
 version = "0.1.0"
+
+[[package]]
+name = "day017_unit_converter"
+version = "0.1.0"
+
+[[package]]
+name = "m1_invoice"
+version = "0.1.0"
+
+[[package]]
+name = "m2_finance"
+version = "0.1.0"

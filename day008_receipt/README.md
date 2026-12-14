@@ -51,4 +51,6 @@ Item { name: "2 x Notebook", price: 11.0 }
 - `use std::fmt;` at the top brings in `fmt`. Without it you get *E0433: cannot find module or crate `fmt`*: one error for every `fmt` you wrote. Skip the help line that says `cargo add fmt`.
 - Display rounds `4.5` to `4.50` because the layout says `.2`. Debug shows the value as it's stored: `4.5`.
 
+🏠 **Module 1 homework:** an invoice generator, on your own. See [`homework/m1_invoice`](../homework/m1_invoice).
+
 Solutions are published on the `solutions` branch 7 days after the video.

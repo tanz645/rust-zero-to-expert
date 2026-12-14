@@ -20,16 +20,27 @@ One folder per lesson day. Each has a `README.md` with the tasks and a starter c
 | 14 | Arrays & slices: [i32; 5], indexes from 0, get, slices like &xs[1..4], iter, sum, max & reverse | [▶ Watch](https://www.youtube.com/watch?v=5EsSV9_8aeA) | [`day014_arrays`](day014_arrays) |
 | 15 | Casting, literals, inference & aliases: as, 300 as u8, 9.99 as i32, 255u8, 0xff, type & usize indexes | [▶ Watch](https://www.youtube.com/watch?v=Xn9pIgGQYFQ) | [`day015_casting`](day015_casting) |
 | 16 | const vs static vs let: a const's type & CAPITAL name, E0435, E0070, static, no let above fn main, [0; SLOTS] | [▶ Watch](https://www.youtube.com/watch?v=6qr0FpJ-Ms4) | [`day016_constants`](day016_constants) |
+| 17 | 🛠 Build: a unit converter: const, functions that give back an f64, rows as tuples, widths, round() before as | [▶ Watch](https://www.youtube.com/watch?v=nZ1KaEOMEak) | [`day017_unit_converter`](day017_unit_converter) |
 
 ```bash
 cargo run -p day001_why_rust      # run a lesson's program
 cargo test -p day003_cargo        # check a lesson's exercises (from Day 3 on)
+cargo test -p m1_invoice          # check a module's homework
 ```
 
 The toolchain is pinned in `rust-toolchain.toml` so compiler messages match the videos.
 From Day 3 on, starter code may contain warnings, messy formatting or failing tests **on purpose**: that's the exercise.
 So run commands for one lesson at a time with `-p dayNNN_…`, not for the whole workspace.
 Solutions are published on the `solutions` branch 7 days after each video.
+
+## Homework
+
+At the end of each module there's a small project to do on your own, with a spec, a rubric and tests. No video: it's all in the README.
+
+| Module | Project | Folder |
+|---|---|---|
+| 1 · Hello World & printing (Days 4–8) | Invoice generator: five items lined up, subtotal, tax and total, and a debug dump | [`homework/m1_invoice`](homework/m1_invoice) |
+| 2 · Variables & primitive types (Days 9–17) | Personal finance calculator: compound interest, a loan's monthly payment, and a bank balance with `checked_` | [`homework/m2_finance`](homework/m2_finance) |
 
 Not affiliated with the Rust Foundation. Some examples are adapted from
 [Rust by Example](https://doc.rust-lang.org/rust-by-example/) (MIT/Apache-2.0).
