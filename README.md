@@ -19,6 +19,7 @@ One folder per lesson day. Each has a `README.md` with the tasks and a starter c
 | 13 | Tuples: (f64, i32, bool), t.0, destructuring with let & returning two values | [▶ Watch](https://www.youtube.com/watch?v=F4XI1ngFCzI) | [`day013_tuples`](day013_tuples) |
 | 14 | Arrays & slices: [i32; 5], indexes from 0, get, slices like &xs[1..4], iter, sum, max & reverse | [▶ Watch](https://www.youtube.com/watch?v=5EsSV9_8aeA) | [`day014_arrays`](day014_arrays) |
 | 15 | Casting, literals, inference & aliases: as, 300 as u8, 9.99 as i32, 255u8, 0xff, type & usize indexes | [▶ Watch](https://www.youtube.com/watch?v=Xn9pIgGQYFQ) | [`day015_casting`](day015_casting) |
+| 16 | const vs static vs let: a const's type & CAPITAL name, E0435, E0070, static, no let above fn main, [0; SLOTS] | [▶ Watch](https://www.youtube.com/watch?v=6qr0FpJ-Ms4) | [`day016_constants`](day016_constants) |
 
 ```bash
 cargo run -p day001_why_rust      # run a lesson's program
