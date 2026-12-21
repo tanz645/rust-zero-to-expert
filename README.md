@@ -21,6 +21,7 @@ One folder per lesson day. Each has a `README.md` with the tasks and a starter c
 | 15 | Casting, literals, inference & aliases: as, 300 as u8, 9.99 as i32, 255u8, 0xff, type & usize indexes | [▶ Watch](https://www.youtube.com/watch?v=Xn9pIgGQYFQ) | [`day015_casting`](day015_casting) |
 | 16 | const vs static vs let: a const's type & CAPITAL name, E0435, E0070, static, no let above fn main, [0; SLOTS] | [▶ Watch](https://www.youtube.com/watch?v=6qr0FpJ-Ms4) | [`day016_constants`](day016_constants) |
 | 17 | 🛠 Build: a unit converter: const, functions that give back an f64, rows as tuples, widths, round() before as | [▶ Watch](https://www.youtube.com/watch?v=nZ1KaEOMEak) | [`day017_unit_converter`](day017_unit_converter) |
+| 18 | Expressions vs statements: a block is a value, the last line has no `;`, `()`, E0308, no `return` needed | [▶ Watch](https://www.youtube.com/watch?v=vqyYTQPmZnA) | [`day018_expressions`](day018_expressions) |
 
 ```bash
 cargo run -p day001_why_rust      # run a lesson's program
