@@ -79,6 +79,10 @@ name = "day019_if_else"
 version = "0.1.0"
 
 [[package]]
+name = "day020_loops"
+version = "0.1.0"
+
+[[package]]
 name = "m1_invoice"
 version = "0.1.0"
 
