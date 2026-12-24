@@ -25,6 +25,7 @@ One folder per lesson day. Each has a `README.md` with the tasks and a starter c
 | 19 | if & else: only a bool, else if, `let x = if …`, every road the same type, E0317, no `? :` needed | [▶ Watch](https://www.youtube.com/watch?v=-m7KWNbZAAM) | [`day019_if_else`](day019_if_else) |
 | 20 | loop, labels & break: `continue`, loops in loops, `break 'outer`, `let x = loop { … break n; … }` | [▶ Watch](https://www.youtube.com/watch?v=KhhDeaPqnV0) | [`day020_loops`](day020_loops) |
 | 21 | while, for & ranges: `1..10` vs `1..=10`, how each loop works, an empty range, `.rev()`, `.step_by(2)`, FizzBuzz | [▶ Watch](https://www.youtube.com/watch?v=TYp21MONfDE) | [`day021_for_ranges`](day021_for_ranges) |
+| 22 | match: how it picks an arm, `_`, E0004, the order of the arms, `let x = match …`, `1..=5`, `6 \| 7`, tuples, a small calculator | [▶ Watch](https://www.youtube.com/watch?v=6nAujmpTABI) | [`day022_match`](day022_match) |
 
 ```bash
 cargo run -p day001_why_rust      # run a lesson's program
