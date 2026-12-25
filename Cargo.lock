@@ -95,6 +95,10 @@ name = "day023_match_guards"
 version = "0.1.0"
 
 [[package]]
+name = "day024_if_let"
+version = "0.1.0"
+
+[[package]]
 name = "m1_invoice"
 version = "0.1.0"
 

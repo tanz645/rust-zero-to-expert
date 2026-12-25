@@ -27,6 +27,7 @@ One folder per lesson day. Each has a `README.md` with the tasks and a starter c
 | 21 | while, for & ranges: `1..10` vs `1..=10`, how each loop works, an empty range, `.rev()`, `.step_by(2)`, FizzBuzz | [▶ Watch](https://www.youtube.com/watch?v=TYp21MONfDE) | [`day021_for_ranges`](day021_for_ranges) |
 | 22 | match: how it picks an arm, `_`, E0004, the order of the arms, `let x = match …`, `1..=5`, `6 \| 7`, tuples, a small calculator | [▶ Watch](https://www.youtube.com/watch?v=6nAujmpTABI) | [`day022_match`](day022_match) |
 | 23 | match guards: a name in a pattern, `n if n % 2 == 0`, why guards don't count, the order of guards, `age @ 13..=19`, `day @ (6 \| 7)`, a roller coaster check | [▶ Watch](https://www.youtube.com/watch?v=wygmzd_LA1Y) | [`day023_match_guards`](day023_match_guards) |
+| 24 | `if let`, `let … else` and `while let`: take the value out of `Some`, E0005, an else that leaves, a phone battery | [▶ Watch](https://www.youtube.com/watch?v=Vf0xxZhACgs) | [`day024_if_let`](day024_if_let) |
 
 ```bash
 cargo run -p day001_why_rust      # run a lesson's program
