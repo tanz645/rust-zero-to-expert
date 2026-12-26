@@ -99,9 +99,17 @@ name = "day024_if_let"
 version = "0.1.0"
 
 [[package]]
+name = "day025_guessing_game"
+version = "0.1.0"
+
+[[package]]
 name = "m1_invoice"
 version = "0.1.0"
 
 [[package]]
 name = "m2_finance"
+version = "0.1.0"
+
+[[package]]
+name = "m3_atm"
 version = "0.1.0"

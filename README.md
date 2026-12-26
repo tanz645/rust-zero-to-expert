@@ -28,6 +28,7 @@ One folder per lesson day. Each has a `README.md` with the tasks and a starter c
 | 22 | match: how it picks an arm, `_`, E0004, the order of the arms, `let x = match …`, `1..=5`, `6 \| 7`, tuples, a small calculator | [▶ Watch](https://www.youtube.com/watch?v=6nAujmpTABI) | [`day022_match`](day022_match) |
 | 23 | match guards: a name in a pattern, `n if n % 2 == 0`, why guards don't count, the order of guards, `age @ 13..=19`, `day @ (6 \| 7)`, a roller coaster check | [▶ Watch](https://www.youtube.com/watch?v=wygmzd_LA1Y) | [`day023_match_guards`](day023_match_guards) |
 | 24 | `if let`, `let … else` and `while let`: take the value out of `Some`, E0005, an else that leaves, a phone battery | [▶ Watch](https://www.youtube.com/watch?v=Vf0xxZhACgs) | [`day024_if_let`](day024_if_let) |
+| 25 | 🛠 Build: a number guessing game. Read the keyboard, `parse`, `Ok` and `Err`, and your first crate: `rand` | [▶ Watch](https://www.youtube.com/watch?v=-g3SH7DWd7Y) | [`day025_guessing_game`](day025_guessing_game) |
 
 ```bash
 cargo run -p day001_why_rust      # run a lesson's program
@@ -48,6 +49,7 @@ At the end of each module there's a small project to do on your own, with a spec
 |---|---|---|
 | 1 · Hello World & printing (Days 4–8) | Invoice generator: five items lined up, subtotal, tax and total, and a debug dump | [`homework/m1_invoice`](homework/m1_invoice) |
 | 2 · Variables & primitive types (Days 9–17) | Personal finance calculator: compound interest, a loan's monthly payment, and a bank balance with `checked_` | [`homework/m2_finance`](homework/m2_finance) |
+| 3 · Expressions & control flow (Days 18–25) | ATM simulator: a menu loop, deposits and withdrawals with rules, and an answer for every wrong input | [`homework/m3_atm`](homework/m3_atm) |
 
 Not affiliated with the Rust Foundation. Some examples are adapted from
 [Rust by Example](https://doc.rust-lang.org/rust-by-example/) (MIT/Apache-2.0).
