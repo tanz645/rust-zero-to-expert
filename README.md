@@ -31,6 +31,7 @@ One folder per lesson day. Each has a `README.md` with the tasks and a starter c
 | 25 | 🛠 Build: a number guessing game. Read the keyboard, `parse`, `Ok` and `Err`, and your first crate: `rand` | [▶ Watch](https://www.youtube.com/watch?v=-g3SH7DWd7Y) | [`day025_guessing_game`](day025_guessing_game) |
 | 26 | Functions: your own `fn`, parameters, `-> i32`, the signature, E0061, a missing arrow, leaving early with `return`, a pizza bill | [▶ Watch](https://www.youtube.com/watch?v=0lvYVqtv4Pg) | [`day026_functions`](day026_functions) |
 | 27 | Leave early: `return;`, checks first instead of `if` inside `if`, functions that never come back (`-> !`), `panic!`, doc comments | [▶ Watch](https://www.youtube.com/watch?v=zGcwsiv6l_w) | [`day027_leave_early`](day027_leave_early) |
+| 28 | Think like a programmer: understand, by hand, steps in words, Rust, check. Digit sum, palindromes, finding a mistake round by round | [▶ Watch](https://www.youtube.com/watch?v=tDYcW3681DY) | [`day028_think_first`](day028_think_first) |
 
 ```bash
 cargo run -p day001_why_rust      # run a lesson's program
