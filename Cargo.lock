@@ -119,6 +119,10 @@ name = "day029_math_toolkit"
 version = "0.1.0"
 
 [[package]]
+name = "day030_calculator"
+version = "0.1.0"
+
+[[package]]
 name = "m1_invoice"
 version = "0.1.0"
 
@@ -128,4 +132,12 @@ version = "0.1.0"
 
 [[package]]
 name = "m3_atm"
+version = "0.1.0"
+
+[[package]]
+name = "m4_converter"
+version = "0.1.0"
+
+[[package]]
+name = "m4_tictactoe"
 version = "0.1.0"

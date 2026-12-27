@@ -33,6 +33,7 @@ One folder per lesson day. Each has a `README.md` with the tasks and a starter c
 | 27 | Leave early: `return;`, checks first instead of `if` inside `if`, functions that never come back (`-> !`), `panic!`, doc comments | [▶ Watch](https://www.youtube.com/watch?v=zGcwsiv6l_w) | [`day027_leave_early`](day027_leave_early) |
 | 28 | Think like a programmer: understand, by hand, steps in words, Rust, check. Digit sum, palindromes, finding a mistake round by round | [▶ Watch](https://www.youtube.com/watch?v=tDYcW3681DY) | [`day028_think_first`](day028_think_first) |
 | 29 | Build: a math toolkit. Factorial, Fibonacci, prime numbers and gcd, and one function that uses another | [▶ Watch](https://www.youtube.com/watch?v=fmYALU8ICAQ) | [`day029_math_toolkit`](day029_math_toolkit) |
+| 30 | Phase 1 checkpoint: a quiz, and a calculator you can talk to, with one small function for each job | [▶ Watch](https://www.youtube.com/watch?v=Tf-zokDLkeQ) | [`day030_calculator`](day030_calculator) |
 
 ```bash
 cargo run -p day001_why_rust      # run a lesson's program
@@ -54,6 +55,8 @@ At the end of each module there's a small project to do on your own, with a spec
 | 1 · Hello World & printing (Days 4–8) | Invoice generator: five items lined up, subtotal, tax and total, and a debug dump | [`homework/m1_invoice`](homework/m1_invoice) |
 | 2 · Variables & primitive types (Days 9–17) | Personal finance calculator: compound interest, a loan's monthly payment, and a bank balance with `checked_` | [`homework/m2_finance`](homework/m2_finance) |
 | 3 · Expressions & control flow (Days 18–25) | ATM simulator: a menu loop, deposits and withdrawals with rules, and an answer for every wrong input | [`homework/m3_atm`](homework/m3_atm) |
+| 4 · Functions & problem solving (Days 26–30) | Tic-tac-toe for two players: a board, turns, 8 ways to win, and a draw | [`homework/m4_tictactoe`](homework/m4_tictactoe) |
+| 4 · Functions & problem solving (Days 26–30) | Number converter: decimal to binary and hex, and binary back to decimal by hand | [`homework/m4_converter`](homework/m4_converter) |
 
 Not affiliated with the Rust Foundation. Some examples are adapted from
 [Rust by Example](https://doc.rust-lang.org/rust-by-example/) (MIT/Apache-2.0).

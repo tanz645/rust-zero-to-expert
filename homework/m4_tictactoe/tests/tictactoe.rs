@@ -1,0 +1,506 @@
+//! Checks for the Module 4 homework. Run them from the repo folder:
+//!
+//!     cargo test -p m4_tictactoe
+//!
+//! Every test plays one or more games, and compares what the game prints.
+//! Don't change this file. Change `src/main.rs` until every test passes.
+
+use std::io::Write;
+use std::process::{Command, Stdio};
+use std::thread::sleep;
+use std::time::{Duration, Instant};
+
+/// Starts the program, types `keys` (one line each), and compares everything it prints.
+/// Stops it after 5 seconds, so a loop with no way out can't keep the tests waiting.
+fn players(keys: &[&str], want: &[&str], hint: &str) {
+    let mut child = Command::new(env!("CARGO_BIN_EXE_m4_tictactoe"))
+        .stdin(Stdio::piped())
+        .stdout(Stdio::piped())
+        .spawn()
+        .expect("could not run the program");
+    let mut keyboard = child.stdin.take().expect("the keyboard is connected");
+    // An error here only means that the program ended early. The comparison below shows it.
+    let _ = keyboard.write_all((keys.join("\n") + "\n").as_bytes());
+    drop(keyboard);
+    let start = Instant::now();
+    while child.try_wait().expect("could not check").is_none() {
+        if start.elapsed() > Duration::from_secs(5) {
+            child.kill().expect("could not stop the program");
+            child.wait().expect("could not stop the program");
+            panic!("\nThe program never stopped: one of your loops has no way out.\n");
+        }
+        sleep(Duration::from_millis(10));
+    }
+    let out = child.wait_with_output().expect("could not read the output");
+    let stdout = String::from_utf8_lossy(&out.stdout).into_owned();
+    let got: Vec<&str> = stdout.lines().collect();
+    assert_eq!(
+        got,
+        want,
+        "\nThis was typed: {}\n\nThe game should print:\n{}\n\nbut it printed:\n{}\n\n{hint}\n",
+        keys.join(", "),
+        want.join("\n"),
+        got.join("\n")
+    );
+}
+
+#[test]
+fn first_row_wins() {
+    players(
+        &["1", "4", "2", "5", "3"],
+        &[
+            "1 | 2 | 3",
+            "4 | 5 | 6",
+            "7 | 8 | 9",
+            "X, choose a square:",
+            "X | 2 | 3",
+            "4 | 5 | 6",
+            "7 | 8 | 9",
+            "O, choose a square:",
+            "X | 2 | 3",
+            "O | 5 | 6",
+            "7 | 8 | 9",
+            "X, choose a square:",
+            "X | X | 3",
+            "O | 5 | 6",
+            "7 | 8 | 9",
+            "O, choose a square:",
+            "X | X | 3",
+            "O | O | 6",
+            "7 | 8 | 9",
+            "X, choose a square:",
+            "X | X | X",
+            "O | O | 6",
+            "7 | 8 | 9",
+            "X wins!",
+        ],
+        "Put the X or the O on the board, change the player, and check has_won after every move.",
+    );
+}
+
+#[test]
+fn wrong_choices_ask_again() {
+    players(
+        &["5", "5", "0", "10", "hello", "", "1", "4", "2", "6"],
+        &[
+            "1 | 2 | 3",
+            "4 | 5 | 6",
+            "7 | 8 | 9",
+            "X, choose a square:",
+            "1 | 2 | 3",
+            "4 | X | 6",
+            "7 | 8 | 9",
+            "O, choose a square:",
+            "Please choose a free square, 1 to 9",
+            "1 | 2 | 3",
+            "4 | X | 6",
+            "7 | 8 | 9",
+            "O, choose a square:",
+            "Please choose a free square, 1 to 9",
+            "1 | 2 | 3",
+            "4 | X | 6",
+            "7 | 8 | 9",
+            "O, choose a square:",
+            "Please choose a free square, 1 to 9",
+            "1 | 2 | 3",
+            "4 | X | 6",
+            "7 | 8 | 9",
+            "O, choose a square:",
+            "Please choose a free square, 1 to 9",
+            "1 | 2 | 3",
+            "4 | X | 6",
+            "7 | 8 | 9",
+            "O, choose a square:",
+            "Please choose a free square, 1 to 9",
+            "1 | 2 | 3",
+            "4 | X | 6",
+            "7 | 8 | 9",
+            "O, choose a square:",
+            "O | 2 | 3",
+            "4 | X | 6",
+            "7 | 8 | 9",
+            "X, choose a square:",
+            "O | 2 | 3",
+            "X | X | 6",
+            "7 | 8 | 9",
+            "O, choose a square:",
+            "O | O | 3",
+            "X | X | 6",
+            "7 | 8 | 9",
+            "X, choose a square:",
+            "O | O | 3",
+            "X | X | X",
+            "7 | 8 | 9",
+            "X wins!",
+        ],
+        "A square that's taken, a wrong number, or text: print the message, and the same player tries again.",
+    );
+}
+
+#[test]
+fn rows_and_columns_win() {
+    players(
+        &["4", "1", "5", "2", "6"],
+        &[
+            "1 | 2 | 3",
+            "4 | 5 | 6",
+            "7 | 8 | 9",
+            "X, choose a square:",
+            "1 | 2 | 3",
+            "X | 5 | 6",
+            "7 | 8 | 9",
+            "O, choose a square:",
+            "O | 2 | 3",
+            "X | 5 | 6",
+            "7 | 8 | 9",
+            "X, choose a square:",
+            "O | 2 | 3",
+            "X | X | 6",
+            "7 | 8 | 9",
+            "O, choose a square:",
+            "O | O | 3",
+            "X | X | 6",
+            "7 | 8 | 9",
+            "X, choose a square:",
+            "O | O | 3",
+            "X | X | X",
+            "7 | 8 | 9",
+            "X wins!",
+        ],
+        "There are three rows and three columns.",
+    );
+    players(
+        &["7", "1", "8", "2", "9"],
+        &[
+            "1 | 2 | 3",
+            "4 | 5 | 6",
+            "7 | 8 | 9",
+            "X, choose a square:",
+            "1 | 2 | 3",
+            "4 | 5 | 6",
+            "X | 8 | 9",
+            "O, choose a square:",
+            "O | 2 | 3",
+            "4 | 5 | 6",
+            "X | 8 | 9",
+            "X, choose a square:",
+            "O | 2 | 3",
+            "4 | 5 | 6",
+            "X | X | 9",
+            "O, choose a square:",
+            "O | O | 3",
+            "4 | 5 | 6",
+            "X | X | 9",
+            "X, choose a square:",
+            "O | O | 3",
+            "4 | 5 | 6",
+            "X | X | X",
+            "X wins!",
+        ],
+        "There are three rows and three columns.",
+    );
+    players(
+        &["1", "2", "4", "3", "7"],
+        &[
+            "1 | 2 | 3",
+            "4 | 5 | 6",
+            "7 | 8 | 9",
+            "X, choose a square:",
+            "X | 2 | 3",
+            "4 | 5 | 6",
+            "7 | 8 | 9",
+            "O, choose a square:",
+            "X | O | 3",
+            "4 | 5 | 6",
+            "7 | 8 | 9",
+            "X, choose a square:",
+            "X | O | 3",
+            "X | 5 | 6",
+            "7 | 8 | 9",
+            "O, choose a square:",
+            "X | O | O",
+            "X | 5 | 6",
+            "7 | 8 | 9",
+            "X, choose a square:",
+            "X | O | O",
+            "X | 5 | 6",
+            "X | 8 | 9",
+            "X wins!",
+        ],
+        "There are three rows and three columns.",
+    );
+    players(
+        &["2", "1", "5", "3", "8"],
+        &[
+            "1 | 2 | 3",
+            "4 | 5 | 6",
+            "7 | 8 | 9",
+            "X, choose a square:",
+            "1 | X | 3",
+            "4 | 5 | 6",
+            "7 | 8 | 9",
+            "O, choose a square:",
+            "O | X | 3",
+            "4 | 5 | 6",
+            "7 | 8 | 9",
+            "X, choose a square:",
+            "O | X | 3",
+            "4 | X | 6",
+            "7 | 8 | 9",
+            "O, choose a square:",
+            "O | X | O",
+            "4 | X | 6",
+            "7 | 8 | 9",
+            "X, choose a square:",
+            "O | X | O",
+            "4 | X | 6",
+            "7 | X | 9",
+            "X wins!",
+        ],
+        "There are three rows and three columns.",
+    );
+    players(
+        &["3", "1", "6", "2", "9"],
+        &[
+            "1 | 2 | 3",
+            "4 | 5 | 6",
+            "7 | 8 | 9",
+            "X, choose a square:",
+            "1 | 2 | X",
+            "4 | 5 | 6",
+            "7 | 8 | 9",
+            "O, choose a square:",
+            "O | 2 | X",
+            "4 | 5 | 6",
+            "7 | 8 | 9",
+            "X, choose a square:",
+            "O | 2 | X",
+            "4 | 5 | X",
+            "7 | 8 | 9",
+            "O, choose a square:",
+            "O | O | X",
+            "4 | 5 | X",
+            "7 | 8 | 9",
+            "X, choose a square:",
+            "O | O | X",
+            "4 | 5 | X",
+            "7 | 8 | X",
+            "X wins!",
+        ],
+        "There are three rows and three columns.",
+    );
+}
+
+#[test]
+fn diagonals_win() {
+    players(
+        &["1", "2", "5", "3", "9"],
+        &[
+            "1 | 2 | 3",
+            "4 | 5 | 6",
+            "7 | 8 | 9",
+            "X, choose a square:",
+            "X | 2 | 3",
+            "4 | 5 | 6",
+            "7 | 8 | 9",
+            "O, choose a square:",
+            "X | O | 3",
+            "4 | 5 | 6",
+            "7 | 8 | 9",
+            "X, choose a square:",
+            "X | O | 3",
+            "4 | X | 6",
+            "7 | 8 | 9",
+            "O, choose a square:",
+            "X | O | O",
+            "4 | X | 6",
+            "7 | 8 | 9",
+            "X, choose a square:",
+            "X | O | O",
+            "4 | X | 6",
+            "7 | 8 | X",
+            "X wins!",
+        ],
+        "The two diagonals are 1, 5, 9 and 3, 5, 7.",
+    );
+    players(
+        &["1", "3", "2", "5", "4", "7"],
+        &[
+            "1 | 2 | 3",
+            "4 | 5 | 6",
+            "7 | 8 | 9",
+            "X, choose a square:",
+            "X | 2 | 3",
+            "4 | 5 | 6",
+            "7 | 8 | 9",
+            "O, choose a square:",
+            "X | 2 | O",
+            "4 | 5 | 6",
+            "7 | 8 | 9",
+            "X, choose a square:",
+            "X | X | O",
+            "4 | 5 | 6",
+            "7 | 8 | 9",
+            "O, choose a square:",
+            "X | X | O",
+            "4 | O | 6",
+            "7 | 8 | 9",
+            "X, choose a square:",
+            "X | X | O",
+            "X | O | 6",
+            "7 | 8 | 9",
+            "O, choose a square:",
+            "X | X | O",
+            "X | O | 6",
+            "O | 8 | 9",
+            "O wins!",
+        ],
+        "The two diagonals are 1, 5, 9 and 3, 5, 7.",
+    );
+}
+
+#[test]
+fn a_draw() {
+    players(
+        &["1", "2", "3", "5", "4", "6", "8", "7", "9"],
+        &[
+            "1 | 2 | 3",
+            "4 | 5 | 6",
+            "7 | 8 | 9",
+            "X, choose a square:",
+            "X | 2 | 3",
+            "4 | 5 | 6",
+            "7 | 8 | 9",
+            "O, choose a square:",
+            "X | O | 3",
+            "4 | 5 | 6",
+            "7 | 8 | 9",
+            "X, choose a square:",
+            "X | O | X",
+            "4 | 5 | 6",
+            "7 | 8 | 9",
+            "O, choose a square:",
+            "X | O | X",
+            "4 | O | 6",
+            "7 | 8 | 9",
+            "X, choose a square:",
+            "X | O | X",
+            "X | O | 6",
+            "7 | 8 | 9",
+            "O, choose a square:",
+            "X | O | X",
+            "X | O | O",
+            "7 | 8 | 9",
+            "X, choose a square:",
+            "X | O | X",
+            "X | O | O",
+            "7 | X | 9",
+            "O, choose a square:",
+            "X | O | X",
+            "X | O | O",
+            "O | X | 9",
+            "X, choose a square:",
+            "X | O | X",
+            "X | O | O",
+            "O | X | X",
+            "It's a draw!",
+        ],
+        "Nine moves, and nobody has won: it's a draw.",
+    );
+    players(
+        &["3", "9", "5", "2", "1", "6", "8", "7", "4"],
+        &[
+            "1 | 2 | 3",
+            "4 | 5 | 6",
+            "7 | 8 | 9",
+            "X, choose a square:",
+            "1 | 2 | X",
+            "4 | 5 | 6",
+            "7 | 8 | 9",
+            "O, choose a square:",
+            "1 | 2 | X",
+            "4 | 5 | 6",
+            "7 | 8 | O",
+            "X, choose a square:",
+            "1 | 2 | X",
+            "4 | X | 6",
+            "7 | 8 | O",
+            "O, choose a square:",
+            "1 | O | X",
+            "4 | X | 6",
+            "7 | 8 | O",
+            "X, choose a square:",
+            "X | O | X",
+            "4 | X | 6",
+            "7 | 8 | O",
+            "O, choose a square:",
+            "X | O | X",
+            "4 | X | O",
+            "7 | 8 | O",
+            "X, choose a square:",
+            "X | O | X",
+            "4 | X | O",
+            "7 | X | O",
+            "O, choose a square:",
+            "X | O | X",
+            "4 | X | O",
+            "O | X | O",
+            "X, choose a square:",
+            "X | O | X",
+            "X | X | O",
+            "O | X | O",
+            "It's a draw!",
+        ],
+        "Nine moves, and nobody has won: it's a draw.",
+    );
+}
+
+#[test]
+fn the_last_move_can_win() {
+    players(
+        &["5", "8", "7", "9", "4", "1", "2", "6", "3"],
+        &[
+            "1 | 2 | 3",
+            "4 | 5 | 6",
+            "7 | 8 | 9",
+            "X, choose a square:",
+            "1 | 2 | 3",
+            "4 | X | 6",
+            "7 | 8 | 9",
+            "O, choose a square:",
+            "1 | 2 | 3",
+            "4 | X | 6",
+            "7 | O | 9",
+            "X, choose a square:",
+            "1 | 2 | 3",
+            "4 | X | 6",
+            "X | O | 9",
+            "O, choose a square:",
+            "1 | 2 | 3",
+            "4 | X | 6",
+            "X | O | O",
+            "X, choose a square:",
+            "1 | 2 | 3",
+            "X | X | 6",
+            "X | O | O",
+            "O, choose a square:",
+            "O | 2 | 3",
+            "X | X | 6",
+            "X | O | O",
+            "X, choose a square:",
+            "O | X | 3",
+            "X | X | 6",
+            "X | O | O",
+            "O, choose a square:",
+            "O | X | 3",
+            "X | X | O",
+            "X | O | O",
+            "X, choose a square:",
+            "O | X | X",
+            "X | X | O",
+            "X | O | O",
+            "X wins!",
+        ],
+        "The ninth move fills the board, and wins too. So look for a winner first, and then for a draw.",
+    );
+}
