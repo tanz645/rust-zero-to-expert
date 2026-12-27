@@ -107,6 +107,10 @@ name = "day026_functions"
 version = "0.1.0"
 
 [[package]]
+name = "day027_leave_early"
+version = "0.1.0"
+
+[[package]]
 name = "m1_invoice"
 version = "0.1.0"
 
