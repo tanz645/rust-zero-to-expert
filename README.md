@@ -34,6 +34,7 @@ One folder per lesson day. Each has a `README.md` with the tasks and a starter c
 | 28 | Think like a programmer: understand, by hand, steps in words, Rust, check. Digit sum, palindromes, finding a mistake round by round | [▶ Watch](https://www.youtube.com/watch?v=tDYcW3681DY) | [`day028_think_first`](day028_think_first) |
 | 29 | Build: a math toolkit. Factorial, Fibonacci, prime numbers and gcd, and one function that uses another | [▶ Watch](https://www.youtube.com/watch?v=fmYALU8ICAQ) | [`day029_math_toolkit`](day029_math_toolkit) |
 | 30 | Phase 1 checkpoint: a quiz, and a calculator you can talk to, with one small function for each job | [▶ Watch](https://www.youtube.com/watch?v=Tf-zokDLkeQ) | [`day030_calculator`](day030_calculator) |
+| 31 | Stack and heap: where your values live, why every `String` variable is 24 bytes, and a worksheet to draw the memory | [▶ Watch](https://www.youtube.com/watch?v=TacXaQcICZM) | [`day031_stack_heap`](day031_stack_heap) |
 
 ```bash
 cargo run -p day001_why_rust      # run a lesson's program
