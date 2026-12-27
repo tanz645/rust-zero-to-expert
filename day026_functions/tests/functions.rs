@@ -77,12 +77,21 @@ fn code() -> String {
         .collect()
 }
 
-/// The body of one function: from its `fn name(` to the next `fn`, or nothing if it isn't there.
+/// The body of one function, without comments, spaces or line breaks: from its line `fn name(`
+/// to the next line that starts with `fn`, or nothing if it isn't there.
 fn body(name: &str) -> String {
-    let code = code();
-    let start = format!("fn{name}(");
-    let rest = code.split_once(start.as_str()).map_or("", |(_, rest)| rest);
-    rest.split("fn").next().unwrap_or("").to_string()
+    let start = format!("fn {name}(");
+    let mut lines = SOURCE
+        .lines()
+        .map(|line| line.split("//").next().unwrap_or("").trim())
+        .skip_while(|line| !line.starts_with(&start));
+    let first = lines.next().unwrap_or("");
+    let rest: String = lines.take_while(|line| !line.starts_with("fn ")).collect();
+    let body = format!("{first}{rest}")
+        .split_whitespace()
+        .collect::<String>();
+    body.split_once('(')
+        .map_or(String::new(), |(_, body)| body.to_string())
 }
 
 /// Checks that the function is there, says what comes back, and is called in main.
