@@ -32,6 +32,7 @@ One folder per lesson day. Each has a `README.md` with the tasks and a starter c
 | 26 | Functions: your own `fn`, parameters, `-> i32`, the signature, E0061, a missing arrow, leaving early with `return`, a pizza bill | [▶ Watch](https://www.youtube.com/watch?v=0lvYVqtv4Pg) | [`day026_functions`](day026_functions) |
 | 27 | Leave early: `return;`, checks first instead of `if` inside `if`, functions that never come back (`-> !`), `panic!`, doc comments | [▶ Watch](https://www.youtube.com/watch?v=zGcwsiv6l_w) | [`day027_leave_early`](day027_leave_early) |
 | 28 | Think like a programmer: understand, by hand, steps in words, Rust, check. Digit sum, palindromes, finding a mistake round by round | [▶ Watch](https://www.youtube.com/watch?v=tDYcW3681DY) | [`day028_think_first`](day028_think_first) |
+| 29 | Build: a math toolkit. Factorial, Fibonacci, prime numbers and gcd, and one function that uses another | [▶ Watch](https://www.youtube.com/watch?v=fmYALU8ICAQ) | [`day029_math_toolkit`](day029_math_toolkit) |
 
 ```bash
 cargo run -p day001_why_rust      # run a lesson's program

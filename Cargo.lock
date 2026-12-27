@@ -115,6 +115,10 @@ name = "day028_think_first"
 version = "0.1.0"
 
 [[package]]
+name = "day029_math_toolkit"
+version = "0.1.0"
+
+[[package]]
 name = "m1_invoice"
 version = "0.1.0"
 
