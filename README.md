@@ -36,6 +36,7 @@ One folder per lesson day. Each has a `README.md` with the tasks and a starter c
 | 30 | Phase 1 checkpoint: a quiz, and a calculator you can talk to, with one small function for each job | [▶ Watch](https://www.youtube.com/watch?v=Tf-zokDLkeQ) | [`day030_calculator`](day030_calculator) |
 | 31 | Stack and heap: where your values live, why every `String` variable is 24 bytes, and a worksheet to draw the memory | [▶ Watch](https://www.youtube.com/watch?v=TacXaQcICZM) | [`day031_stack_heap`](day031_stack_heap) |
 | 32 | Ownership: one owner for every value, what a move is, and how to fix "borrow of moved value" | [▶ Watch](https://www.youtube.com/watch?v=HJUk82wAg84) | [`day032_ownership`](day032_ownership) |
+| 33 | Copy and clone: why a number is copied and a `String` moves, when to clone, and an undo key | [▶ Watch](https://www.youtube.com/watch?v=7kLLzjsz9E0) | [`day033_copy_clone`](day033_copy_clone) |
 
 ```bash
 cargo run -p day001_why_rust      # run a lesson's program
