@@ -127,6 +127,10 @@ name = "day031_stack_heap"
 version = "0.1.0"
 
 [[package]]
+name = "day032_ownership"
+version = "0.1.0"
+
+[[package]]
 name = "m1_invoice"
 version = "0.1.0"
 
