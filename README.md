@@ -46,6 +46,7 @@ One folder per lesson day. Each has a `README.md` with the tasks and a starter c
 | 40 | Slices: borrow only a part of a text or a list with `&str` and `&[i32]`, and find the first and the last word | [▶ Watch](https://www.youtube.com/watch?v=0aovm30F_RI) | [`day040_slices`](day040_slices) |
 | 41 | The word `ref`: look into a box without taking anything out, with `ref`, `ref mut` and `&` in a pattern | [▶ Watch](https://www.youtube.com/watch?v=JaDzb1cQ7D4) | [`day041_ref_pattern`](day041_ref_pattern) |
 | 42 | Build a text analyzer: count words, find the longest one, and find words that you can read backwards | [▶ Watch](https://www.youtube.com/watch?v=ub7_HNiPoys) | [`day042_text_analyzer`](day042_text_analyzer) |
+| 43 | Structs: make your own types, fill in the fields, change them, and copy the rest with two dots | [▶ Watch](https://www.youtube.com/watch?v=FkZiGJniPPA) | [`day043_structs`](day043_structs) |
 
 ```bash
 cargo run -p day001_why_rust      # run a lesson's program

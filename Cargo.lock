@@ -171,6 +171,10 @@ name = "day042_text_analyzer"
 version = "0.1.0"
 
 [[package]]
+name = "day043_structs"
+version = "0.1.0"
+
+[[package]]
 name = "m1_invoice"
 version = "0.1.0"
 
