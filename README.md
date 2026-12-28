@@ -38,6 +38,7 @@ One folder per lesson day. Each has a `README.md` with the tasks and a starter c
 | 32 | Ownership: one owner for every value, what a move is, and how to fix "borrow of moved value" | [▶ Watch](https://www.youtube.com/watch?v=HJUk82wAg84) | [`day032_ownership`](day032_ownership) |
 | 33 | Copy and clone: why a number is copied and a `String` moves, when to clone, and an undo key | [▶ Watch](https://www.youtube.com/watch?v=7kLLzjsz9E0) | [`day033_copy_clone`](day033_copy_clone) |
 | 34 | Drop: who cleans up and when, last in first out, leaving early with `drop()`, and lights that turn themselves off | [▶ Watch](https://www.youtube.com/watch?v=t1eaDDSWnhg) | [`day034_drop`](day034_drop) |
+| 35 | Ownership and functions: give a `String` away, get it back, take out one part, and a card that everybody signs | [▶ Watch](https://www.youtube.com/watch?v=jzhFaIkINW8) | [`day035_give_back`](day035_give_back) |
 
 ```bash
 cargo run -p day001_why_rust      # run a lesson's program
