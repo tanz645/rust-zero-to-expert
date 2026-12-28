@@ -167,6 +167,10 @@ name = "day041_ref_pattern"
 version = "0.1.0"
 
 [[package]]
+name = "day042_text_analyzer"
+version = "0.1.0"
+
+[[package]]
 name = "m1_invoice"
 version = "0.1.0"
 
@@ -188,4 +192,8 @@ version = "0.1.0"
 
 [[package]]
 name = "m5_journal"
+version = "0.1.0"
+
+[[package]]
+name = "m6_string_utils"
 version = "0.1.0"

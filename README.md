@@ -45,6 +45,7 @@ One folder per lesson day. Each has a `README.md` with the tasks and a starter c
 | 39 | Read borrow checker errors like a story: the loan, the problem and the last use, with E0505, E0506 and E0597 | [▶ Watch](https://www.youtube.com/watch?v=yhsLus1DBfI) | [`day039_read_errors`](day039_read_errors) |
 | 40 | Slices: borrow only a part of a text or a list with `&str` and `&[i32]`, and find the first and the last word | [▶ Watch](https://www.youtube.com/watch?v=0aovm30F_RI) | [`day040_slices`](day040_slices) |
 | 41 | The word `ref`: look into a box without taking anything out, with `ref`, `ref mut` and `&` in a pattern | [▶ Watch](https://www.youtube.com/watch?v=JaDzb1cQ7D4) | [`day041_ref_pattern`](day041_ref_pattern) |
+| 42 | Build a text analyzer: count words, find the longest one, and find words that you can read backwards | [▶ Watch](https://www.youtube.com/watch?v=ub7_HNiPoys) | [`day042_text_analyzer`](day042_text_analyzer) |
 
 ```bash
 cargo run -p day001_why_rust      # run a lesson's program
@@ -69,6 +70,7 @@ At the end of each module there's a small project to do on your own, with a spec
 | 4 · Functions & problem solving (Days 26–30) | Tic-tac-toe for two players: a board, turns, 8 ways to win, and a draw | [`homework/m4_tictactoe`](homework/m4_tictactoe) |
 | 4 · Functions & problem solving (Days 26–30) | Number converter: decimal to binary and hex, and binary back to decimal by hand | [`homework/m4_converter`](homework/m4_converter) |
 | 5 · Memory & ownership (Days 31–36) | Ownership journal: draw who owns what in ten small programs, and check your answers | [`homework/m5_journal`](homework/m5_journal) |
+| 6 · Borrowing (Days 37–42) | Text tools without a clone: big first letters, words in reverse, and the longest hidden palindrome | [`homework/m6_string_utils`](homework/m6_string_utils) |
 
 Not affiliated with the Rust Foundation. Some examples are adapted from
 [Rust by Example](https://doc.rust-lang.org/rust-by-example/) (MIT/Apache-2.0).
