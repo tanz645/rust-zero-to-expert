@@ -42,6 +42,7 @@ One folder per lesson day. Each has a `README.md` with the tasks and a starter c
 | 36 | Build: fix the compiler, ten ownership puzzles with three questions and four tools | [▶ Watch](https://www.youtube.com/watch?v=AM1UeDMyMyQ) | [`day036_fix_the_compiler`](day036_fix_the_compiler) |
 | 37 | References and borrowing: lend a value with `&`, keep it, and find the longest song in a playlist | [▶ Watch](https://www.youtube.com/watch?v=9TjEY5VkP9E) | [`day037_borrow`](day037_borrow) |
 | 38 | `&mut` and one strict rule: many readers or one writer, the star `*`, and five broken programs to fix | [▶ Watch](https://www.youtube.com/watch?v=SMqE9WuvuAg) | [`day038_one_writer`](day038_one_writer) |
+| 39 | Read borrow checker errors like a story: the loan, the problem and the last use, with E0505, E0506 and E0597 | [▶ Watch](https://www.youtube.com/watch?v=yhsLus1DBfI) | [`day039_read_errors`](day039_read_errors) |
 
 ```bash
 cargo run -p day001_why_rust      # run a lesson's program
