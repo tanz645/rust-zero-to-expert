@@ -44,6 +44,7 @@ One folder per lesson day. Each has a `README.md` with the tasks and a starter c
 | 38 | `&mut` and one strict rule: many readers or one writer, the star `*`, and five broken programs to fix | [▶ Watch](https://www.youtube.com/watch?v=SMqE9WuvuAg) | [`day038_one_writer`](day038_one_writer) |
 | 39 | Read borrow checker errors like a story: the loan, the problem and the last use, with E0505, E0506 and E0597 | [▶ Watch](https://www.youtube.com/watch?v=yhsLus1DBfI) | [`day039_read_errors`](day039_read_errors) |
 | 40 | Slices: borrow only a part of a text or a list with `&str` and `&[i32]`, and find the first and the last word | [▶ Watch](https://www.youtube.com/watch?v=0aovm30F_RI) | [`day040_slices`](day040_slices) |
+| 41 | The word `ref`: look into a box without taking anything out, with `ref`, `ref mut` and `&` in a pattern | [▶ Watch](https://www.youtube.com/watch?v=JaDzb1cQ7D4) | [`day041_ref_pattern`](day041_ref_pattern) |
 
 ```bash
 cargo run -p day001_why_rust      # run a lesson's program

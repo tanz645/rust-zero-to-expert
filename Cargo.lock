@@ -163,6 +163,10 @@ name = "day040_slices"
 version = "0.1.0"
 
 [[package]]
+name = "day041_ref_pattern"
+version = "0.1.0"
+
+[[package]]
 name = "m1_invoice"
 version = "0.1.0"
 
