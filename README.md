@@ -40,6 +40,7 @@ One folder per lesson day. Each has a `README.md` with the tasks and a starter c
 | 34 | Drop: who cleans up and when, last in first out, leaving early with `drop()`, and lights that turn themselves off | [▶ Watch](https://www.youtube.com/watch?v=t1eaDDSWnhg) | [`day034_drop`](day034_drop) |
 | 35 | Ownership and functions: give a `String` away, get it back, take out one part, and a card that everybody signs | [▶ Watch](https://www.youtube.com/watch?v=jzhFaIkINW8) | [`day035_give_back`](day035_give_back) |
 | 36 | Build: fix the compiler, ten ownership puzzles with three questions and four tools | [▶ Watch](https://www.youtube.com/watch?v=AM1UeDMyMyQ) | [`day036_fix_the_compiler`](day036_fix_the_compiler) |
+| 37 | References and borrowing: lend a value with `&`, keep it, and find the longest song in a playlist | [▶ Watch](https://www.youtube.com/watch?v=9TjEY5VkP9E) | [`day037_borrow`](day037_borrow) |
 
 ```bash
 cargo run -p day001_why_rust      # run a lesson's program

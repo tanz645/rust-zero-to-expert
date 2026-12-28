@@ -147,6 +147,10 @@ name = "day036_fix_the_compiler"
 version = "0.1.0"
 
 [[package]]
+name = "day037_borrow"
+version = "0.1.0"
+
+[[package]]
 name = "m1_invoice"
 version = "0.1.0"
 
