@@ -143,6 +143,10 @@ name = "day035_give_back"
 version = "0.1.0"
 
 [[package]]
+name = "day036_fix_the_compiler"
+version = "0.1.0"
+
+[[package]]
 name = "m1_invoice"
 version = "0.1.0"
 
@@ -160,4 +164,8 @@ version = "0.1.0"
 
 [[package]]
 name = "m4_tictactoe"
+version = "0.1.0"
+
+[[package]]
+name = "m5_journal"
 version = "0.1.0"

@@ -39,6 +39,7 @@ One folder per lesson day. Each has a `README.md` with the tasks and a starter c
 | 33 | Copy and clone: why a number is copied and a `String` moves, when to clone, and an undo key | [▶ Watch](https://www.youtube.com/watch?v=7kLLzjsz9E0) | [`day033_copy_clone`](day033_copy_clone) |
 | 34 | Drop: who cleans up and when, last in first out, leaving early with `drop()`, and lights that turn themselves off | [▶ Watch](https://www.youtube.com/watch?v=t1eaDDSWnhg) | [`day034_drop`](day034_drop) |
 | 35 | Ownership and functions: give a `String` away, get it back, take out one part, and a card that everybody signs | [▶ Watch](https://www.youtube.com/watch?v=jzhFaIkINW8) | [`day035_give_back`](day035_give_back) |
+| 36 | Build: fix the compiler, ten ownership puzzles with three questions and four tools | [▶ Watch](https://www.youtube.com/watch?v=AM1UeDMyMyQ) | [`day036_fix_the_compiler`](day036_fix_the_compiler) |
 
 ```bash
 cargo run -p day001_why_rust      # run a lesson's program
@@ -62,6 +63,7 @@ At the end of each module there's a small project to do on your own, with a spec
 | 3 · Expressions & control flow (Days 18–25) | ATM simulator: a menu loop, deposits and withdrawals with rules, and an answer for every wrong input | [`homework/m3_atm`](homework/m3_atm) |
 | 4 · Functions & problem solving (Days 26–30) | Tic-tac-toe for two players: a board, turns, 8 ways to win, and a draw | [`homework/m4_tictactoe`](homework/m4_tictactoe) |
 | 4 · Functions & problem solving (Days 26–30) | Number converter: decimal to binary and hex, and binary back to decimal by hand | [`homework/m4_converter`](homework/m4_converter) |
+| 5 · Memory & ownership (Days 31–36) | Ownership journal: draw who owns what in ten small programs, and check your answers | [`homework/m5_journal`](homework/m5_journal) |
 
 Not affiliated with the Rust Foundation. Some examples are adapted from
 [Rust by Example](https://doc.rust-lang.org/rust-by-example/) (MIT/Apache-2.0).
