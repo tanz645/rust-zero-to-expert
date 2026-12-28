@@ -151,6 +151,10 @@ name = "day037_borrow"
 version = "0.1.0"
 
 [[package]]
+name = "day038_one_writer"
+version = "0.1.0"
+
+[[package]]
 name = "m1_invoice"
 version = "0.1.0"
 
