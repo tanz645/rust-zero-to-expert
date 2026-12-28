@@ -43,6 +43,7 @@ One folder per lesson day. Each has a `README.md` with the tasks and a starter c
 | 37 | References and borrowing: lend a value with `&`, keep it, and find the longest song in a playlist | [▶ Watch](https://www.youtube.com/watch?v=9TjEY5VkP9E) | [`day037_borrow`](day037_borrow) |
 | 38 | `&mut` and one strict rule: many readers or one writer, the star `*`, and five broken programs to fix | [▶ Watch](https://www.youtube.com/watch?v=SMqE9WuvuAg) | [`day038_one_writer`](day038_one_writer) |
 | 39 | Read borrow checker errors like a story: the loan, the problem and the last use, with E0505, E0506 and E0597 | [▶ Watch](https://www.youtube.com/watch?v=yhsLus1DBfI) | [`day039_read_errors`](day039_read_errors) |
+| 40 | Slices: borrow only a part of a text or a list with `&str` and `&[i32]`, and find the first and the last word | [▶ Watch](https://www.youtube.com/watch?v=0aovm30F_RI) | [`day040_slices`](day040_slices) |
 
 ```bash
 cargo run -p day001_why_rust      # run a lesson's program
